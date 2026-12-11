@@ -1,0 +1,105 @@
+{
+ "id": "centro-cultural",
+ "t": "Centro cultural de producción y exposición de arte",
+ "y": "2026 · Proyecto individual · Dársena F, CABA · Cátedra Ledesma Solsona, FADU–UBA",
+ "d": [
+  "El proyecto parte de la intención de generar una nueva relación entre la ciudad, el paisaje y el río, a través de un centro cultural destinado a la producción y exposición de arte. La propuesta se implanta como una pieza perpendicular al terreno, que atraviesa un pasaje peatonal y se apoya sobre el parque del otro lado, permitiendo que el espacio verde se prolongue hasta alcanzar el río. De esta manera, el edificio no se plantea como una barrera, sino como una operación que libera el suelo y transforma el parque en un espacio continuo.",
+  "La arquitectura se organiza a partir de dos operaciones principales: las cajas y la placa. Las cajas, concebidas como volúmenes pesados de hormigón, contienen los espacios que requieren mayores luces y condiciones de iluminación natural más controladas. Estas piezas atraviesan la placa y conforman la estructura que la sostiene, estableciendo una relación entre organización programática y sistema constructivo.",
+  "Por otro lado, la placa se plantea como un elemento ligero y elevado del suelo, que permite mantener la continuidad del parque por debajo. Su envolvente permeable establece una relación más abierta con el entorno, mientras que su elevación libera la planta baja y refuerza la condición pública del proyecto. La combinación entre la masa de las cajas y la liviandad de la placa construye una tensión entre lo cerrado y lo abierto, lo pesado y lo ligero.",
+  "La organización programática se desarrolla en dos niveles de relación con el paisaje. En el 0,00, el parque constituye la planta de acceso y continuidad pública, permitiendo atravesar el edificio y prolongar el recorrido hacia el río. En el primer piso, P1, se concentra el programa principal, articulando salas de exposición, espacios de producción, auditorio y áreas de encuentro. De esta manera, el proyecto propone un edificio que integra cultura y espacio público, donde la arquitectura no solo aloja actividades, sino que construye una nueva continuidad entre el parque, la ciudad y el río."
+ ],
+ "cover": "images/cc/cover.jpg",
+ "thumb": "images/cc/thumb.jpg",
+ "sections": [
+  {
+   "h": "Visualizaciones",
+   "items": [
+    {
+     "src": "images/cc/v1.jpg",
+     "cap": "Vista aérea",
+     "tall": false
+    },
+    {
+     "src": "images/cc/v2.jpg",
+     "cap": "Desde el río",
+     "tall": false
+    },
+    {
+     "src": "images/cc/v3.jpg",
+     "cap": "Hall y escalera",
+     "tall": false
+    },
+    {
+     "src": "images/cc/v4.jpg",
+     "cap": "Café sobre el río",
+     "tall": false
+    },
+    {
+     "src": "images/cc/v5.jpg",
+     "cap": "Sala de exposición",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Maqueta",
+   "items": [
+    {
+     "src": "images/cc/maq.jpg",
+     "cap": "Maqueta de estudio",
+     "tall": true
+    }
+   ]
+  },
+  {
+   "h": "Implantación y plantas",
+   "items": [
+    {
+     "src": "images/cc/p1.jpg",
+     "cap": "Implantación · 1:750",
+     "tall": false
+    },
+    {
+     "src": "images/cc/p2.jpg",
+     "cap": "Planta baja · 1:250",
+     "tall": false
+    },
+    {
+     "src": "images/cc/p3.jpg",
+     "cap": "Planta 1 · 1:250",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Cortes, vistas y detalle",
+   "items": [
+    {
+     "src": "images/cc/c1.jpg",
+     "cap": "Axonometría y corte A-A · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cc/c2.jpg",
+     "cap": "Cortes B-B, C-C y D-D · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cc/c3.jpg",
+     "cap": "Vistas · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cc/c4.jpg",
+     "cap": "Corte vista · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cc/c5.jpg",
+     "cap": "Corte vista · 1:25",
+     "tall": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "centro-de-investigacion-medica",
+ "t": "Centro de investigación médica",
+ "y": "2026 · En dupla con Clara Trench · Antigua Estación Coronel Lynch · Cátedra Ledesma Solsona, FADU–UBA",
+ "d": [
+  "El proyecto parte de la recuperación y transformación de un conjunto de galpones industriales preexistentes, vinculados originalmente a la producción, para incorporar un nuevo programa de investigación y conocimiento.",
+  "La intervención se organiza a partir de tres piezas principales: los dos galpones existentes, destinados a producción; un nuevo volumen de cuatro niveles, que concentra los espacios públicos en planta baja y primer piso y los laboratorios y áreas de investigación en los niveles superiores; y un volumen de menor escala destinado a biblioteca y auditorio.",
+  "Por encima de esta estructura aparece el elemento que articula todo el proyecto: una pasarela pública elevada a 4 metros del suelo que conecta el proyecto con el otro lado de las vías del tren, conectando ambos lados del barrio. La pasarela también atraviesa los galpones y conecta los distintos edificios, funcionando como un verdadero espacio público. Más que un elemento de circulación, se plantea como una planta baja pública elevada, capaz de vincular los distintos programas y, al mismo tiempo, conectar las dos partes del territorio.",
+  "De esta manera, el proyecto propone dos niveles de relación con el sitio. En planta baja, el suelo se libera y se transforma progresivamente en un paisaje naturalizado, con vegetación que recupera el carácter de reserva. Por encima, la pasarela construye un nuevo nivel, donde circulación, encuentro y conexión se integran en una única pieza arquitectónica.",
+  "La pasarela se convierte así en el elemento que da unidad al conjunto: un espacio intermedio entre la arquitectura, el paisaje y la ciudad, capaz de atravesar lo existente, vincular lo nuevo y construir una nueva forma de recorrer y experimentar el proyecto."
+ ],
+ "cover": "images/cim/cover.jpg",
+ "thumb": "images/cim/thumb.jpg",
+ "sections": [
+  {
+   "h": "Visualizaciones",
+   "items": [
+    {
+     "src": "images/cim/v1.jpg",
+     "cap": "Vista desde la vereda · paso sobre nivel",
+     "tall": false
+    },
+    {
+     "src": "images/cim/v2.jpg",
+     "cap": "Pasarela y edificio",
+     "tall": false
+    },
+    {
+     "src": "images/cim/v3.jpg",
+     "cap": "Relación PB–P1",
+     "tall": false
+    },
+    {
+     "src": "images/cim/v4.jpg",
+     "cap": "Interior",
+     "tall": false
+    },
+    {
+     "src": "images/cim/v5.jpg",
+     "cap": "Recorrido por la pasarela",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Maqueta",
+   "items": [
+    {
+     "src": "images/cim/m1.jpg",
+     "cap": "Maqueta · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cim/m2.jpg",
+     "cap": "Detalle de maqueta",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Proceso y croquis",
+   "items": [
+    {
+     "src": "images/cim/pr1.jpg",
+     "cap": "Maqueta de implantación · 1:500",
+     "tall": false
+    },
+    {
+     "src": "images/cim/pr2.jpg",
+     "cap": "Croquis de conjunto",
+     "tall": false
+    },
+    {
+     "src": "images/cim/pr3.jpg",
+     "cap": "Croquis de la pasarela",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Axonometrías",
+   "items": [
+    {
+     "src": "images/cim/a1.jpg",
+     "cap": "Axonometría de la pasarela",
+     "tall": false
+    },
+    {
+     "src": "images/cim/a2.jpg",
+     "cap": "Axonometría del conjunto",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Plantas",
+   "items": [
+    {
+     "src": "images/cim/pl1.jpg",
+     "cap": "Planta baja · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cim/pl2.jpg",
+     "cap": "Planta 1 · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cim/pl3.jpg",
+     "cap": "Planta 2 · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cim/pl4.jpg",
+     "cap": "Planta 3 · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cim/pl5.jpg",
+     "cap": "Planta de techos · 1:200",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Cortes y vistas",
+   "items": [
+    {
+     "src": "images/cim/c1.jpg",
+     "cap": "Cortes A-A, B-B y C-C · 1:200",
+     "tall": false
+    },
+    {
+     "src": "images/cim/c2.jpg",
+     "cap": "Vistas · 1:200",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Detalles constructivos",
+   "items": [
+    {
+     "src": "images/cim/d1.jpg",
+     "cap": "Corte y vista del edificio",
+     "tall": true
+    },
+    {
+     "src": "images/cim/d2.jpg",
+     "cap": "Corte y vista del edificio (detalle)",
+     "tall": true
+    },
+    {
+     "src": "images/cim/d3.jpg",
+     "cap": "Detalle de la pasarela",
+     "tall": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "casa-dual",
+ "t": "Casa Dual",
+ "y": "2026 · Vivienda unifamiliar · Ejercicio de diseño y resolución constructiva · Cátedra Castellano, FADU–UBA",
+ "d": [
+  "La Casa Dual está implantada en un lote amplio y verde de 20 x 30 m, buscando una relación directa con el entorno. Su morfología se compone de dos prismas quebrados que, al desplazarse, generan terrazas y espacios semicubiertos, ampliando el habitar más allá del volumen.",
+  "El frente del proyecto da al sur para poder orientar todo el programa al norte y así favorecer la privacidad y aprovechar el asoleamiento favorable. Los quiebres volumétricos permiten abrir visuales al exterior, mientras que los semicubiertos actúan como espacios de transición.",
+  "El programa se organiza en dos sectores: uno público, con estar-comedor-cocina integrados, y otro privado, con cuarto-baño-vestidor-estar. La morfología potencia estos usos al vincularlos con espacios exteriores diferenciados, generando espacios tanto públicos como íntimos.",
+  "Así, la vivienda logra una espacialidad flexible, integrándose al paisaje y permitiendo darle a sus espacios distintos usos.",
+  "Equipo: Mariano Arrechea, Catarina Casais, Santiago Lanzi, Facundo Sanchez Burgardt, Josefina Tangherlini, Clara Trench."
+ ],
+ "cover": "images/cd/cover.jpg",
+ "thumb": "images/cd/thumb.jpg",
+ "sections": [
+  {
+   "h": "Visualizaciones",
+   "items": [
+    {
+     "src": "images/cd/v1.jpg",
+     "cap": "Vista desde el jardín",
+     "tall": false
+    },
+    {
+     "src": "images/cd/v2.jpg",
+     "cap": "Estudio y terraza",
+     "tall": false
+    },
+    {
+     "src": "images/cd/v3.jpg",
+     "cap": "Estar-comedor",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Plantas",
+   "items": [
+    {
+     "src": "images/cd/p1.jpg",
+     "cap": "Planta baja · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/p2.jpg",
+     "cap": "Planta 1 · 1:50",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Vistas y cortes",
+   "items": [
+    {
+     "src": "images/cd/c1.jpg",
+     "cap": "Vista norte · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/c2.jpg",
+     "cap": "Vista sur · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/c3.jpg",
+     "cap": "Corte A-A · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/c4.jpg",
+     "cap": "Corte B-B · 1:50",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Documentación estructural",
+   "items": [
+    {
+     "src": "images/cd/s1.jpg",
+     "cap": "Planta baja acotada · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/s2.jpg",
+     "cap": "Planta 1 acotada · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/s3.jpg",
+     "cap": "Planta de techos · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/s4.jpg",
+     "cap": "Fundaciones",
+     "tall": false
+    },
+    {
+     "src": "images/cd/s5.jpg",
+     "cap": "Vista norte estructural · 1:50",
+     "tall": false
+    },
+    {
+     "src": "images/cd/s6.jpg",
+     "cap": "Vista sur estructural · 1:50",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Resolución de encuentros",
+   "items": [
+    {
+     "src": "images/cd/r1.jpg",
+     "cap": "Corte integral y detalles constructivos",
+     "tall": true
+    }
+   ]
+  }
+ ]
+}

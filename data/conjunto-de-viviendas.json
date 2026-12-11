@@ -1,0 +1,108 @@
+{
+ "id": "conjunto-de-viviendas",
+ "t": "Conjunto de viviendas",
+ "y": "2025 · En dupla con Clara Trench · Cátedra Ledesma Solsona, FADU–UBA",
+ "d": [
+  "El proyecto del conjunto de viviendas en Villa Urquiza surgió a partir de la necesidad de repensar la vida urbana contemporánea y explorar nuevas formas de habitar en comunidad. El enfoque estuvo en proponer un edificio que se vincule activamente con su entorno, que dialogue con la manzana y que aporte calidad espacial a las personas que lo habitan y a quienes transitan la esquina.",
+  "Creemos que el desafío no era solo diseñar departamentos, sino imaginar un modo de habitar que combinara espacios propios, instancias de sociabilidad y un uso más flexible de las áreas comunes. Por eso el edificio incorpora una primera planta de monoambientes tipo coliving, donde la vida cotidiana se vuelve más versátil y colaborativa. Por otro lado, las plantas superiores alojan unidades unifamiliares de estilo más tradicional. De esta forma conformamos un conjunto diverso que responde a distintas formas de vida.",
+  "Uno de los gestos principales del proyecto fue generar esquinas. En lugar de completar el volumen de manera tradicional, se decidió espejar la esquina para liberarla y “desarmarla”, generando nuevas visuales y más frentes hacia la orientación norte. Esta operación permitió que todas las tipologías funcionen de manera pasante y en forma de barra, ganando así todas las orientaciones.",
+  "En relación al entorno inmediato, el proyecto se orientó hacia los edificios vecinos con la intención de integrarse y cerrar la manzana. No se trató únicamente de implantar un objeto aislado, sino de construir continuidad urbana, acompañando alturas y reconociendo las preexistencias.",
+  "La estrategia de orientación fue clave. Priorizar el norte permitió crear expansiones generosas, balcones profundos y espacios que funcionan como filtros entre interior y exterior. La vida cotidiana se extiende hacia afuera, aprovechando la luz, el aire y las visuales hacia la trama de Villa Urquiza.",
+  "El lenguaje estructural también forma parte del concepto. El uso de vigas que se cruzan y sobresalen crea un ritmo volumétrico que define la identidad del edificio. La estructura se vuelve arquitectura: determina los llenos y vacíos, genera sombras y ordena las plantas.",
+  "En definitiva, el proyecto sintetiza sus decisiones a través de una implantación que se abre y se adapta a la ciudad y una estructura que ordena las visuales y define la experiencia espacial. Estas operaciones permiten configurar viviendas flexibles y generar situaciones de encuentro que fortalecen la vida comunitaria, consolidando un edificio que no solo responde a su entorno, sino que lo completa y lo potencia."
+ ],
+ "cover": "images/cv/cover.jpg",
+ "thumb": "images/cv/thumb.jpg",
+ "sections": [
+  {
+   "h": "Visualizaciones",
+   "items": [
+    {
+     "src": "images/cv/v1.jpg",
+     "cap": "Vista aérea desde la calle",
+     "tall": false
+    },
+    {
+     "src": "images/cv/v2.jpg",
+     "cap": "Planta baja y acceso",
+     "tall": false
+    },
+    {
+     "src": "images/cv/v3.jpg",
+     "cap": "Vista desde la esquina",
+     "tall": false
+    },
+    {
+     "src": "images/cv/v4.jpg",
+     "cap": "Estar-comedor",
+     "tall": false
+    },
+    {
+     "src": "images/cv/v5.jpg",
+     "cap": "Dormitorio",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Esquemas de concepto",
+   "items": [
+    {
+     "src": "images/cv/e1.jpg",
+     "cap": "Concepto, primeras ideas y encuentro entre vigas",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Implantación y plantas",
+   "items": [
+    {
+     "src": "images/cv/p0.jpg",
+     "cap": "Implantación",
+     "tall": false
+    },
+    {
+     "src": "images/cv/p1.jpg",
+     "cap": "Planta baja",
+     "tall": false
+    },
+    {
+     "src": "images/cv/p2.jpg",
+     "cap": "Planta · NPT +7.00",
+     "tall": false
+    },
+    {
+     "src": "images/cv/p3.jpg",
+     "cap": "Planta · NPT +16.00",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Cortes y vistas",
+   "items": [
+    {
+     "src": "images/cv/c1.jpg",
+     "cap": "Corte longitudinal",
+     "tall": false
+    },
+    {
+     "src": "images/cv/c2.jpg",
+     "cap": "Corte transversal",
+     "tall": false
+    },
+    {
+     "src": "images/cv/c3.jpg",
+     "cap": "Vista frontal",
+     "tall": false
+    },
+    {
+     "src": "images/cv/c4.jpg",
+     "cap": "Vista lateral",
+     "tall": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "escuela-de-arte",
+ "t": "Escuela de Arte — INA",
+ "y": "2025 · En dupla con Clara Trench · Cátedra Ledesma Solsona, FADU–UBA",
+ "d": [
+  "El proyecto del INA (Instituto Nacional de las Artes) surgió hace unos meses con el objetivo de brindar una nueva propuesta de educación artística. El enfoque se centró en la necesidad de pensar este edificio no solo como una construcción, sino como un equipamiento urbano capaz de promover la interacción entre usuarios y contribuir al desarrollo de su comunidad.",
+  "Al tratarse de un edificio escolar, comprendimos que el análisis debía profundizar en los parámetros específicos que hacen al diseño de un espacio dedicado a la educación. Debíamos integrar pedagogía, diseño y funcionalidad, con la intención de crear entornos que favorezcan el aprendizaje y la socialización de estudiantes y docentes. Diseñar una escuela no es solo pensar en aulas y patios; es pensar en la experiencia educativa en su totalidad, en cómo el espacio puede potenciar o limitar los procesos personales y en cómo influye directamente en la salud física, emocional y social de quienes lo habitan.",
+  "El INA se encuentra ubicado en la esquina de Donado y Echeverría, un punto estratégico. Está implantado frente a la plaza Zapiola. Su fácil acceso por transporte público garantiza una excelente accesibilidad.",
+  "Uno de los desafíos principales fue proyectar una escuela que se adaptara a metodologías pedagógicas actuales. Para ello, se diseñaron en la segunda planta espacios modulares y versátiles, con paneles plegables con el objetivo de lograr espacios grandes y comunitarios, que permiten realizar diversas actividades en simultáneo como artes plásticas o danza. A su vez estos espacios están contenidos por la estructura, las vigas de 3.5 metros de alto determinan los ambientes sin la necesidad de tabiques que corten la visual hacia exteriores o talleres vecinos. En la primera planta están las aulas teóricas. La planta baja, en cambio, es un espacio abierto sin un uso determinado o limitado.",
+  "Otro de los puntos que tuvimos en cuenta a la hora de diseñar esta obra fue el contacto con el entorno, con la calle y con la plaza. Buscamos que la obra se adaptara al contexto urbano que la contiene. Todas las plantas se abren tanto hacia la plaza como hacia los patios. Esto permite la permeabilidad del adentro y el afuera, de lo material y lo natural. También priorizamos la iluminación natural cenital con una claraboya que proyecta luz hacia todas las plantas atravesando un vacío, de esta forma conectando todas las plantas.",
+  "Una infraestructura educativa bien pensada puede marcar la diferencia en la calidad de la enseñanza y en la experiencia cotidiana de quienes la habitan. Este proyecto, en diálogo con su entorno y con los desafíos del presente, busca ser una contribución concreta al desarrollo de una sociedad más consciente, transformadora y creativa."
+ ],
+ "cover": "images/ina/cover.jpg",
+ "thumb": "images/ina/thumb.jpg",
+ "sections": [
+  {
+   "h": "Visualizaciones",
+   "items": [
+    {
+     "src": "images/ina/v1.jpg",
+     "cap": "Acceso desde la plaza",
+     "tall": false
+    },
+    {
+     "src": "images/ina/v2.jpg",
+     "cap": "Patio de esculturas",
+     "tall": false
+    },
+    {
+     "src": "images/ina/v3.jpg",
+     "cap": "Patio hundido y rampa",
+     "tall": false
+    },
+    {
+     "src": "images/ina/v4.jpg",
+     "cap": "Recorrido junto al espejo de agua",
+     "tall": false
+    },
+    {
+     "src": "images/ina/v5.jpg",
+     "cap": "Hall central",
+     "tall": false
+    },
+    {
+     "src": "images/ina/v6.jpg",
+     "cap": "Pasarela interior y terraza",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Esquemas",
+   "items": [
+    {
+     "src": "images/ina/e1.jpg",
+     "cap": "Esquemas volumétricos",
+     "tall": true
+    }
+   ]
+  },
+  {
+   "h": "Implantación y plantas",
+   "items": [
+    {
+     "src": "images/ina/p0.jpg",
+     "cap": "Implantación · 1:500",
+     "tall": false
+    },
+    {
+     "src": "images/ina/p1.jpg",
+     "cap": "Subsuelo",
+     "tall": false
+    },
+    {
+     "src": "images/ina/p2.jpg",
+     "cap": "Planta baja",
+     "tall": false
+    },
+    {
+     "src": "images/ina/p3.jpg",
+     "cap": "Planta 1",
+     "tall": false
+    },
+    {
+     "src": "images/ina/p4.jpg",
+     "cap": "Planta 2",
+     "tall": false
+    }
+   ]
+  },
+  {
+   "h": "Cortes y fachadas",
+   "items": [
+    {
+     "src": "images/ina/c1.jpg",
+     "cap": "Cortes transversal y longitudinal",
+     "tall": false
+    },
+    {
+     "src": "images/ina/c2.jpg",
+     "cap": "Fachadas transversal y longitudinal",
+     "tall": false
+    }
+   ]
+  }
+ ]
+}
