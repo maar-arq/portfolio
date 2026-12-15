@@ -34,7 +34,7 @@ h2{font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
 .card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .card:hover .img{border-color:var(--accent)}.card:hover .img img{transform:scale(1.03)}
 .card h3{font-weight:500;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding-top:14px}
-.tag{display:inline-block;vertical-align:middle;margin-left:10px;padding:2px 9px;border:1px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;line-height:1.6}.tag.big{margin:0 0 14px}
+.kind{color:var(--accent);margin-right:8px;padding-right:8px;border-right:1px solid currentColor;opacity:.85}.tag{display:inline-block;vertical-align:middle;margin-left:10px;padding:2px 9px;border:1px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;line-height:1.6}.tag.big{margin:0 0 14px}
 .card small{display:block;font-weight:300;color:var(--sage);font-size:12px}
 .detail{max-width:1100px;padding:40px 0 80px}
 .back{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage)}.back:hover{color:var(--accent)}
@@ -96,7 +96,7 @@ footer a:hover{color:var(--accent)}
 var IDS=["dos-casas-munro", "centro-cultural", "centro-de-investigacion-medica", "conjunto-de-viviendas", "escuela-de-arte", "casa-dual"];
 function boot(P){
 var $=function(s){return document.querySelector(s)};
-$("#grid").innerHTML=P.map(function(p){return '<a class="card" href="#'+p.id+'"><div class="img"><img loading="lazy" alt="'+p.t+'" src="'+p.thumb+'"></div><h3>'+p.t+(p.tag?'<span class="tag">'+p.tag+'</span>':'')+'</h3><small>'+p.y.split(" · ").slice(0,2).join(" · ")+'</small></a>'}).join("");
+$("#grid").innerHTML=P.map(function(p){return '<a class="card" href="#'+p.id+'"><div class="img"><img loading="lazy" alt="'+p.t+'" src="'+p.thumb+'"></div><h3>'+p.t+(p.tag?'<span class="tag">'+p.tag+'</span>':'')+'</h3><small><span class="kind">'+(/FADU/.test(p.y)?'Académico':'Profesional')+'</span>'+p.y.split(" · ").slice(0,2).join(" · ")+'</small></a>'}).join("");
 function detail(i){
   var p=P[i],n=P[(i+1)%P.length],b=P[(i+P.length-1)%P.length];
   $("#detail").innerHTML='<a class="back" href="#proyectos">← Proyectos</a><h1>'+p.t+'</h1>'+(p.tag?'<span class="tag big">'+p.tag+'</span>':'')+'<div class="sub">'+p.y+'</div>'
