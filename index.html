@@ -34,6 +34,23 @@ h2{font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
 .card .img{background:var(--ph);aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);transition:.2s}
 .card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .card:hover .img{border-color:var(--accent)}.card:hover .img img{transform:scale(1.03)}
+/* portada: renders de los proyectos pasando */
+.home{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;padding-bottom:48px}
+.home .hero{min-height:0;gap:22px}
+.reel{position:relative;display:block;overflow:hidden;background:var(--ph);aspect-ratio:4/5;max-height:56vh;width:100%;order:-1;margin-top:20px}
+.reel .fr{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.reel .fr.on{opacity:1;z-index:1}
+.reel .fr img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.1);transition:transform 6s linear}
+.reel .fr.on img{transform:scale(1)}
+.rv-meta{position:absolute;z-index:3;left:18px;right:18px;bottom:26px;display:flex;justify-content:space-between;gap:12px;color:#F0EEE5;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.rv-t{transition:opacity .5s}.rv-t.out{opacity:0}
+.rv-bar{position:absolute;z-index:3;left:18px;right:18px;bottom:16px;height:2px;background:rgba(240,238,229,.35)}
+.rv-bar b{display:block;height:100%;width:0;background:#F0EEE5}
+.rv-bar b.go{width:100%;transition:width var(--t,4.5s) linear}
+.reel::after{content:"";position:absolute;z-index:2;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,rgba(20,24,18,.45));pointer-events:none}
+@media (min-width:900px){.home{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;gap:56px;min-height:calc(100vh - 120px);padding:24px 0 48px}
+  .reel{order:0;margin-top:0}.home .hero h1{font-size:clamp(64px,8.5vw,140px)}.reel{aspect-ratio:auto;height:min(76vh,760px);max-height:none}}
+@media (prefers-reduced-motion:reduce){.reel .fr img{transition:none;transform:none}}
 /* recorrido de renders al pararse sobre un proyecto */
 .card .img{position:relative}
 .card .sl{position:absolute;inset:0;opacity:0;transition:opacity .7s ease}
@@ -80,14 +97,15 @@ footer a:hover{color:var(--accent)}
   <nav><a href="#proyectos" data-v="proyectos">Proyectos</a><a href="#sobre-mi" data-v="sobre-mi">Sobre mí</a><a href="#contacto" data-v="contacto">Contacto</a></nav>
 </header>
 <main>
-  <section class="view" id="v-home">
+  <section class="view" id="v-home"><div class="home">
     <div class="hero">
       <h1>MAAR<span>.arq</span></h1>
       <p>Arquitectura entre el arte y la ingeniería: proporción, morfología y emoción en diálogo con la precisión y el confort.</p>
       <a class="btn" href="#proyectos">Proyectos</a>
       <div class="social"><a href="https://www.instagram.com/maar.arq/" target="_blank" rel="noopener">Instagram</a><a href="mailto:marianoarrechea@gmail.com">Email</a><a href="https://wa.me/5491153175111" target="_blank" rel="noopener">WhatsApp</a></div>
     </div>
-  </section>
+    <a class="reel" id="reel" href="#proyectos" aria-label="Ver proyectos"><div class="rv-meta"><span class="rv-t"></span><span class="rv-n"></span></div><div class="rv-bar"><b></b></div></a>
+  </div></section>
   <section class="view" id="v-proyectos"><h2>Proyectos seleccionados</h2><div class="grid" id="grid"></div></section>
   <section class="view" id="v-detail"><div class="detail" id="detail"></div></section>
   <section class="view" id="v-sobre-mi">
@@ -131,6 +149,19 @@ function route(){
   window.scrollTo(0,0);
 }
 addEventListener("hashchange",route);route();
+/* portada: un render de cada proyecto, en loop */
+(function(){
+  var R=document.getElementById("reel"),T=R.querySelector(".rv-t"),N=R.querySelector(".rv-n"),B=R.querySelector(".rv-bar b"),RMv=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var F=P.map(function(p){var d=document.createElement("div");d.className="fr";var im=document.createElement("img");im.alt=p.t;im.src=p.cover.replace("cover.jpg","h/hero.jpg");im.decoding="async";d.appendChild(im);R.insertBefore(d,R.firstChild);return d});
+  var k=-1,STEPH=4500,tm=null;
+  function show(i){k=i;F.forEach(function(f,j){f.classList.toggle("on",j===i)});
+    T.classList.add("out");setTimeout(function(){T.textContent=P[i].t;T.classList.remove("out")},250);
+    N.textContent=String(i+1).padStart(2,"0")+" / "+String(P.length).padStart(2,"0");R.setAttribute("href","#"+P[i].id);R.setAttribute("aria-label","Ver "+P[i].t);
+    B.classList.remove("go");B.style.setProperty("--t",STEPH+"ms");void B.offsetWidth;if(!RMv)B.classList.add("go");
+    clearTimeout(tm);if(!RMv)tm=setTimeout(function(){show((k+1)%P.length)},STEPH)}
+  show(0);
+  document.addEventListener("visibilitychange",function(){if(document.hidden)clearTimeout(tm);else show(k)});
+})();
 /* recorrido de renders: con el mouse encima en la compu, al llegar al centro de la pantalla en el celu */
 var STEP=1600,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 document.querySelectorAll(".card").forEach(function(c){
