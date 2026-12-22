@@ -101,5 +101,27 @@
     }
    ]
   }
+ ],
+ "hover": [
+  {
+   "src": "images/cc/h/v1.jpg",
+   "cap": "Vista aérea"
+  },
+  {
+   "src": "images/cc/h/v2.jpg",
+   "cap": "Desde el río"
+  },
+  {
+   "src": "images/cc/h/v3.jpg",
+   "cap": "Hall y escalera"
+  },
+  {
+   "src": "images/cc/h/v4.jpg",
+   "cap": "Café sobre el río"
+  },
+  {
+   "src": "images/cc/h/v5.jpg",
+   "cap": "Sala de exposición"
+  }
  ]
 }

@@ -92,5 +92,27 @@
     }
    ]
   }
+ ],
+ "hover": [
+  {
+   "src": "images/munro/h/v1.jpg",
+   "cap": "Living-comedor abierto a la galería y el jardín"
+  },
+  {
+   "src": "images/munro/h/v2.jpg",
+   "cap": "Cocina y barra longitudinal"
+  },
+  {
+   "src": "images/munro/h/v3.jpg",
+   "cap": "Estar"
+  },
+  {
+   "src": "images/munro/h/v4.jpg",
+   "cap": "Dormitorio en suite"
+  },
+  {
+   "src": "images/munro/h/v5.jpg",
+   "cap": "Living, cocina y comedor hacia la terraza"
+  }
  ]
 }

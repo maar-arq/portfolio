@@ -157,5 +157,27 @@
     }
    ]
   }
+ ],
+ "hover": [
+  {
+   "src": "images/cim/h/v1.jpg",
+   "cap": "Vista desde la vereda · paso sobre nivel"
+  },
+  {
+   "src": "images/cim/h/v2.jpg",
+   "cap": "Pasarela y edificio"
+  },
+  {
+   "src": "images/cim/h/v3.jpg",
+   "cap": "Relación PB–P1"
+  },
+  {
+   "src": "images/cim/h/v4.jpg",
+   "cap": "Interior"
+  },
+  {
+   "src": "images/cim/h/v5.jpg",
+   "cap": "Recorrido por la pasarela"
+  }
  ]
 }

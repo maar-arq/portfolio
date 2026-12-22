@@ -104,5 +104,27 @@
     }
    ]
   }
+ ],
+ "hover": [
+  {
+   "src": "images/cv/h/v1.jpg",
+   "cap": "Vista aérea desde la calle"
+  },
+  {
+   "src": "images/cv/h/v2.jpg",
+   "cap": "Planta baja y acceso"
+  },
+  {
+   "src": "images/cv/h/v3.jpg",
+   "cap": "Vista desde la esquina"
+  },
+  {
+   "src": "images/cv/h/v4.jpg",
+   "cap": "Estar-comedor"
+  },
+  {
+   "src": "images/cv/h/v5.jpg",
+   "cap": "Dormitorio"
+  }
  ]
 }

@@ -103,5 +103,27 @@
     }
    ]
   }
+ ],
+ "hover": [
+  {
+   "src": "images/ina/h/v1.jpg",
+   "cap": "Acceso desde la plaza"
+  },
+  {
+   "src": "images/ina/h/v2.jpg",
+   "cap": "Patio de esculturas"
+  },
+  {
+   "src": "images/ina/h/v3.jpg",
+   "cap": "Patio hundido y rampa"
+  },
+  {
+   "src": "images/ina/h/v4.jpg",
+   "cap": "Recorrido junto al espejo de agua"
+  },
+  {
+   "src": "images/ina/h/v5.jpg",
+   "cap": "Hall central"
+  }
  ]
 }

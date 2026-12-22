@@ -33,6 +33,21 @@ h2{font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
 .card .img{background:var(--ph);aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);transition:.2s}
 .card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .card:hover .img{border-color:var(--accent)}.card:hover .img img{transform:scale(1.03)}
+/* recorrido de renders al pararse sobre un proyecto */
+.card .img{position:relative}
+.card .sl{position:absolute;inset:0;opacity:0;transition:opacity .7s ease}
+.card .sl.on{opacity:1}
+.card .sl img{transform:scale(1.001);transition:transform 2.6s cubic-bezier(.22,1,.36,1)}
+.card .sl.on img{transform:scale(1.05)}
+.card .bar{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:4px;opacity:0;transition:opacity .4s}
+.card .bar i{flex:1;height:2px;background:rgba(240,238,229,.45);overflow:hidden}
+.card .bar i b{display:block;height:100%;width:0;background:#F0EEE5}
+.card .bar i.done b{width:100%}
+.card .bar i.now b{width:100%;transition:width var(--t,1.6s) linear}
+.card.play .bar{opacity:1}
+.card .cap{position:absolute;left:12px;bottom:22px;color:#F0EEE5;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;text-shadow:0 1px 8px rgba(0,0,0,.45);opacity:0;transition:opacity .4s}
+.card.play .cap{opacity:1}
+@media (prefers-reduced-motion:reduce){.card .sl img{transition:none;transform:none!important}}
 .card h3{font-weight:500;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding-top:14px}
 .kind{color:var(--accent);margin-right:8px;padding-right:8px;border-right:1px solid currentColor;opacity:.85}.tag{display:inline-block;vertical-align:middle;margin-left:10px;padding:2px 9px;border:1px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;line-height:1.6}.tag.big{margin:0 0 14px}
 .card small{display:block;font-weight:300;color:var(--sage);font-size:12px}
@@ -96,7 +111,7 @@ footer a:hover{color:var(--accent)}
 var IDS=["dos-casas-munro", "centro-cultural", "centro-de-investigacion-medica", "conjunto-de-viviendas", "escuela-de-arte", "casa-dual"];
 function boot(P){
 var $=function(s){return document.querySelector(s)};
-$("#grid").innerHTML=P.map(function(p){return '<a class="card" href="#'+p.id+'"><div class="img"><img loading="lazy" alt="'+p.t+'" src="'+p.thumb+'"></div><h3>'+p.t+(p.tag?'<span class="tag">'+p.tag+'</span>':'')+'</h3><small><span class="kind">'+(/FADU/.test(p.y)?'Académico':'Profesional')+'</span>'+p.y.split(" · ").slice(0,2).join(" · ")+'</small></a>'}).join("");
+$("#grid").innerHTML=P.map(function(p){return '<a class="card" data-id="'+p.id+'" href="#'+p.id+'"><div class="img"><img loading="lazy" alt="'+p.t+'" src="'+p.thumb+'">'+((p.hover||[]).length>1?'<div class="bar">'+p.hover.map(function(){return '<i><b></b></i>'}).join("")+'</div><span class="cap"></span>':'')+'</div><h3>'+p.t+(p.tag?'<span class="tag">'+p.tag+'</span>':'')+'</h3><small><span class="kind">'+(/FADU/.test(p.y)?'Académico':'Profesional')+'</span>'+p.y.split(" · ").slice(0,2).join(" · ")+'</small></a>'}).join("");
 function detail(i){
   var p=P[i],n=P[(i+1)%P.length],b=P[(i+P.length-1)%P.length];
   $("#detail").innerHTML='<a class="back" href="#proyectos">← Proyectos</a><h1>'+p.t+'</h1>'+(p.tag?'<span class="tag big">'+p.tag+'</span>':'')+'<div class="sub">'+p.y+'</div>'
@@ -115,6 +130,27 @@ function route(){
   window.scrollTo(0,0);
 }
 addEventListener("hashchange",route);route();
+/* recorrido de renders: con el mouse encima en la compu, al llegar al centro de la pantalla en el celu */
+var STEP=1600,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".card").forEach(function(c){
+  var p=P.filter(function(x){return x.id===c.dataset.id})[0],H=(p&&p.hover)||[];if(H.length<2)return;
+  var box=c.querySelector(".img"),bars=c.querySelectorAll(".bar i"),cap=c.querySelector(".cap"),layers=null,k=-1,tm=null;
+  function build(){if(layers)return;layers=H.map(function(h){var d=document.createElement("div");d.className="sl";var im=document.createElement("img");im.alt="";im.src=h.src;d.appendChild(im);box.insertBefore(d,box.querySelector(".bar"));return d})}
+  function show(i){k=i;layers.forEach(function(l,j){l.classList.toggle("on",j===i)});cap.textContent=H[i].cap;
+    bars.forEach(function(b,j){b.classList.remove("now");b.classList.toggle("done",j<i)});
+    var b=bars[i];b.style.setProperty("--t",STEP+"ms");void b.offsetWidth;b.classList.add("now");
+    tm=setTimeout(function(){show((i+1)%H.length)},STEP)}
+  function start(){if(tm||RM)return;build();c.classList.add("play");show(0)}
+  function stop(){clearTimeout(tm);tm=null;c.classList.remove("play");if(layers)layers.forEach(function(l){l.classList.remove("on")})}
+  c._start=start;c._stop=stop;
+  addEventListener("hashchange",stop);
+  c.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse")start()});
+  c.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse")stop()});
+});
+if(!matchMedia("(hover:hover) and (pointer:fine)").matches){
+  var mid=new IntersectionObserver(function(es){es.forEach(function(e){var c=e.target;if(!c._start)return;if(e.isIntersecting)c._start();else c._stop()})},{rootMargin:"-35% 0px -35% 0px"});
+  document.querySelectorAll(".card").forEach(function(c){mid.observe(c)});
+}
 var lbList=[],lbI=0;
 function lbShow(){var im=lbList[lbI];$("#lb img").src=im.src;$("#lb span").textContent=(im.alt||"")+"  ·  "+(lbI+1)+" / "+lbList.length}
 document.addEventListener("click",function(e){var t=e.target;if(t.closest&&t.closest("[data-cv]")){lbList=[{src:"images/cv-mariano-arrechea.jpg",alt:"Currículum"}];lbI=0;lbShow();$("#lb").classList.add("on");return}

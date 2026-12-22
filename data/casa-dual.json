@@ -117,5 +117,19 @@
     }
    ]
   }
+ ],
+ "hover": [
+  {
+   "src": "images/cd/h/v1.jpg",
+   "cap": "Vista desde el jardín"
+  },
+  {
+   "src": "images/cd/h/v2.jpg",
+   "cap": "Estudio y terraza"
+  },
+  {
+   "src": "images/cd/h/v3.jpg",
+   "cap": "Estar-comedor"
+  }
  ]
 }
