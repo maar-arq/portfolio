@@ -40,7 +40,7 @@ main{padding:0 clamp(20px,5vw,64px)}
 .social{display:flex;gap:22px;flex-wrap:wrap;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--sage)}
 .social a:hover{color:var(--accent)}.social a,.cvopen{display:inline-flex;align-items:center}.ic{width:17px;height:17px;margin-right:8px;flex:none}.about p a{display:inline-flex;align-items:center}.cvopen{cursor:pointer;border:1px solid var(--accent);color:var(--accent);padding:12px 24px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;transition:.2s;background:none;font-family:inherit}.cvopen:hover{background:var(--accent);color:var(--bg)}.cvopen small{margin-left:10px;font-size:14px}
 h2{font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);padding:48px 0 28px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:36px 28px;padding-bottom:64px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:56px 40px;padding-bottom:64px}@media (min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card .img{background:var(--ph);aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);transition:.2s}
 .card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .card:hover .img{border-color:var(--accent)}.card:hover .img img{transform:scale(1.03)}
