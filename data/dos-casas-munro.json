@@ -9,7 +9,7 @@
   "Casa alta · 104 m² totales, con terrazas y espacios exteriores incluidos. En planta alta, dos dormitorios, baño completo y un living, cocina y comedor integrados que se abren a una gran terraza con parrilla, ideal para reuniones. Una terraza de servicio independiente resuelve lo cotidiano sin invadir los espacios de estar, y los parasoles verticales hacia la calle filtran la luz y cuidan la privacidad.",
   "La vegetación como protagonista. La vegetación acompaña la arquitectura en cada espacio: enmarca las vistas, da sombra en verano y ayuda a ventilar y mantener una temperatura agradable de forma natural. También ordena la casa, separando los distintos ambientes y las dos unidades con límites verdes en lugar de muros, para que cada hogar tenga su intimidad sin perder amplitud."
  ],
- "cover": "images/munro/cover.jpg",
+ "cover": "images/munro/living-baja.jpg",
  "thumb": "images/munro/thumb.jpg",
  "sections": [
   {
@@ -40,6 +40,11 @@
   {
    "h": "Casa alta",
    "items": [
+    {
+     "src": "images/munro/cover.jpg",
+     "cap": "Fachada a la calle con parasoles verticales",
+     "tall": false
+    },
     {
      "src": "images/munro/v5.jpg",
      "cap": "Living, cocina y comedor hacia la terraza",
