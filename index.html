@@ -34,6 +34,23 @@ h2{font-weight:500;font-size:13px;letter-spacing:.18em;text-transform:uppercase;
 .card .img{background:var(--ph);aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line);transition:.2s}
 .card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .card:hover .img{border-color:var(--accent)}.card:hover .img img{transform:scale(1.03)}
+/* proyectos: tono neutro de la paleta en reposo, color al pararse, y la imagen crece hasta la portada */
+.card .img{position:relative;isolation:isolate}
+.card .img img{filter:grayscale(1) contrast(.92) brightness(1.04);transform:scale(1);transition:filter .7s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1)}
+.card .img::after{content:"";position:absolute;inset:0;background:#92977A;mix-blend-mode:multiply;opacity:.38;transition:opacity .7s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.card.lit .img img,.card:focus-visible .img img{filter:none;transform:scale(1.05)}
+.card.lit .img::after,.card:focus-visible .img::after{opacity:0}
+.card.lit .img{border-color:var(--accent)}
+.card h3{transition:color .4s}.card.lit h3{color:var(--accent)}
+html.vt .view.on{animation:none}
+::view-transition-group(pimg){animation-duration:.75s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(pimg),::view-transition-new(pimg){height:100%;object-fit:cover;overflow:hidden}
+::view-transition-old(pimg){animation:none;opacity:1}
+::view-transition-new(pimg){animation:pfade .45s .1s ease both}
+@keyframes pfade{from{opacity:0}to{opacity:1}}
+::view-transition-old(root){animation:pout .3s ease both}::view-transition-new(root){animation:pin .5s .2s ease both}
+@keyframes pout{to{opacity:0}}@keyframes pin{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.card .img img{transition:none}.card.lit .img img{transform:none}}
 .card h3{font-weight:500;font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding-top:14px}
 .kind{color:var(--accent);margin-right:8px;padding-right:8px;border-right:1px solid currentColor;opacity:.85}.tag{display:inline-block;vertical-align:middle;margin-left:10px;padding:2px 9px;border:1px solid var(--accent);color:var(--accent);font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;line-height:1.6}.tag.big{margin:0 0 14px}
 .card small{display:block;font-weight:300;color:var(--sage);font-size:12px}
@@ -97,11 +114,11 @@ footer a:hover{color:var(--accent)}
 var IDS=["dos-casas-munro", "centro-cultural", "centro-de-investigacion-medica", "conjunto-de-viviendas", "escuela-de-arte", "casa-dual"];
 function boot(P){
 var $=function(s){return document.querySelector(s)};
-$("#grid").innerHTML=P.map(function(p){return '<a class="card" href="#'+p.id+'"><div class="img"><img loading="lazy" alt="'+p.t+'" src="'+p.thumb+'"></div><h3>'+p.t+(p.tag?'<span class="tag">'+p.tag+'</span>':'')+'</h3><small><span class="kind">'+(/FADU/.test(p.y)?'Académico':'Profesional')+'</span>'+p.y.split(" · ").slice(0,2).join(" · ")+'</small></a>'}).join("");
+$("#grid").innerHTML=P.map(function(p){return '<a class="card" data-id="'+p.id+'" href="#'+p.id+'"><div class="img"><img loading="lazy" alt="'+p.t+'" src="'+p.thumb+'"></div><h3>'+p.t+(p.tag?'<span class="tag">'+p.tag+'</span>':'')+'</h3><small><span class="kind">'+(/FADU/.test(p.y)?'Académico':'Profesional')+'</span>'+p.y.split(" · ").slice(0,2).join(" · ")+'</small></a>'}).join("");
 function detail(i){
   var p=P[i],n=P[(i+1)%P.length],b=P[(i+P.length-1)%P.length];
   $("#detail").innerHTML='<a class="back" href="#proyectos">← Proyectos</a><h1>'+p.t+'</h1>'+(p.tag?'<span class="tag big">'+p.tag+'</span>':'')+'<div class="sub">'+p.y+'</div>'
-  +'<img class="cov" data-z alt="'+p.t+'" src="'+p.cover+'">'
+  +'<img class="cov" data-z alt="'+p.t+'" src="'+p.cover+'" style="view-transition-name:pimg">'
   +'<div class="txt">'+p.d.map(function(t){return '<p>'+t+'</p>'}).join("")+'</div>'
   +p.sections.map(function(s){return '<h4>'+s.h+'</h4>'+s.items.map(function(f){return '<figure class="'+(f.tall?"tall":"")+'"><img data-z loading="lazy" alt="'+f.cap+'" src="'+f.src+'"><figcaption>'+f.cap+'</figcaption></figure>'}).join("")}).join("")
   +'<div class="next"><a href="#'+b.id+'">← '+b.t+'</a><a href="#'+n.id+'">'+n.t+' →</a></div>';
@@ -115,7 +132,33 @@ function route(){
   document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.v===v||(v==="detail"&&a.dataset.v==="proyectos"))});
   window.scrollTo(0,0);
 }
-addEventListener("hashchange",route);route();
+/* color al pararse: mouse en la compu, centro de la pantalla en el celu */
+var FINE=matchMedia("(hover:hover) and (pointer:fine)").matches,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".card").forEach(function(c){
+  c.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse")c.classList.add("lit")});
+  c.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse")c.classList.remove("lit")});
+  c.addEventListener("pointerdown",function(){c.classList.add("lit")});
+});
+if(!FINE){var mid=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle("lit",e.isIntersecting)})},{rootMargin:"-38% 0px -38% 0px"});document.querySelectorAll(".card").forEach(function(c){mid.observe(c)})}
+/* la imagen del proyecto crece hasta ser la portada, y vuelve a su lugar */
+var cur=(location.hash||"#home").slice(1);
+function viewOf(h){var i=-1;P.forEach(function(p,j){if(p.id===h)i=j});if(i>=0)return "detail";return document.getElementById("v-"+h)?h:"home"}
+function go(){
+  var h=(location.hash||"#home").slice(1),prev=cur,pv=viewOf(prev),nv=viewOf(h);cur=h;
+  var morph=(pv==="proyectos"&&nv==="detail")||(pv==="detail"&&nv==="proyectos");
+  if(!morph||!document.startViewTransition||RM){route();return}
+  var card=document.querySelector('.card[data-id="'+(nv==="detail"?h:prev)+'"]'),cimg=card&&card.querySelector(".img img");
+  if(nv==="detail"&&cimg)cimg.style.viewTransitionName="pimg";
+  document.documentElement.classList.add("vt");
+  var t=document.startViewTransition(function(){
+    if(cimg)cimg.style.viewTransitionName="";
+    route();
+    if(nv==="proyectos"&&card){card.scrollIntoView({block:"center"});card.classList.add("lit");cimg.style.viewTransitionName="pimg";setTimeout(function(){if(FINE&&!card.matches(":hover"))card.classList.remove("lit")},900);return}
+    var c=$("#detail .cov");return Promise.race([c.decode?c.decode().catch(function(){}):0,new Promise(function(ok){setTimeout(ok,600)})]);
+  });
+  t.finished.finally(function(){document.documentElement.classList.remove("vt");if(cimg)cimg.style.viewTransitionName=""});
+}
+addEventListener("hashchange",go);route();
 var lbList=[],lbI=0;
 function lbShow(){var im=lbList[lbI];$("#lb img").src=im.src;$("#lb span").textContent=(im.alt||"")+"  ·  "+(lbI+1)+" / "+lbList.length}
 document.addEventListener("click",function(e){var t=e.target;if(t.closest&&t.closest("[data-cv]")){lbList=[{src:"images/cv-mariano-arrechea.jpg",alt:"Currículum"}];lbI=0;lbShow();$("#lb").classList.add("on");return}
